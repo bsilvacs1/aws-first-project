@@ -57,9 +57,9 @@ Região us-east-1
 | Tags | `Name=webserver`, `Project=cloud-project`, `Environment=lab` |
 | Bucket | `cloud-project-assets` |
 
-## Nota sobre o laboratório
+## Detalhe sobre o laboratório
 
-O laboratório dura **30 minutos** e o ambiente pode reiniciar. Por isso:
+O laboratório tem uma duração de **30 minutos** , o que por sua vez reiniciou o processo inúmeras vezes. Por isso:
 - o Security Group teve de ser **recriado** a meio do projeto (ver "Problemas encontrados");
 - os IDs gerados (`sg-...`) e o nome do terminal mudam entre screenshots;
 - os valores fixos do lab (como `subnet-default-c`) mantêm-se.
