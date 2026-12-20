@@ -1,4 +1,4 @@
-# Meu primeiro projeto AWS: instância EC2 e bucket S3 com o AWS CLI
+# O meu primeiro projeto na AWS: Instância EC2 e Bucket S3 com o AWS CLI
 
 ## Visão geral
 
@@ -7,7 +7,8 @@ Este é o meu primeiro projeto prático na AWS. Fiz tudo pelo **AWS CLI** (termi
 Criei:
 - Uma instância EC2 `t3.micro` com Amazon Linux 2023;
 - Um Security Group com a porta 80 aberta;
-- Um bucket S3 com um ficheiro de teste.
+- Um bucket S3 com um ficheiro de teste;
+- Utilizei também uma VPC, Subnet e uma ImageId (conforme a disponibilidade do lab).
 
 > **Importante:** não instalei servidor web, por isso a instância **não responde a pedidos HTTP**. A EC2 e o S3 também **não estão ligados entre si**. É um projeto de aprendizagem.
 
@@ -72,7 +73,7 @@ aws sts get-caller-identity
 aws configure list
 ```
 
-A conta é `000000000000` e o utilizador é `root`, ou seja, um ambiente de laboratório. As credenciais e a região (`us-east-1`) vêm de variáveis de ambiente, por isso não precisei de `aws configure`.
+A conta é `000000000000` e o utilizador é `root`, ou seja, é um ambiente de laboratório. As credenciais e a região (`us-east-1`) vêm de variáveis de ambiente, por isso não precisei de utilizar `aws configure`.
 
 ### 2. Escolher a subnet
 
