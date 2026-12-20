@@ -162,6 +162,9 @@ aws s3 ls s3://$BUCKET/
 ![Identidade](screenshots/01-identity.png)
 O `get-caller-identity` mostra a conta `000000000000` e o `root`, que confirmam ser um laboratório. Em cima vê-se também um erro meu (`config.sh: command not found`).
 
+---
+
+
 **02 – Subnets disponíveis** (`screenshots/02-subnets.png`)
 ![Subnets](screenshots/02-subnets.png)
 Três subnets na `vpc-default`, uma por zona, todas com IP público.
