@@ -190,6 +190,9 @@ Criação do `webserver-sg` na `vpc-default`. A consulta mostra o grupo ainda se
 ![Porta 80](screenshots/05-port-80-rule.png)
 A regra TCP 80 aberta a `0.0.0.0/0`. Este foi o primeiro Security Group, que depois foi recriado (ver "Problemas encontrados").
 
+--
+
+
 **06 – Lançamento da instância** (`screenshots/06-run-instances.png`)
 ![run-instances](screenshots/06-run-instances.png)
 O comando `run-instances` com as variáveis. A saída mostra o `webserver-sg` associado.
@@ -200,6 +203,9 @@ O comando `run-instances` com as variáveis. A saída mostra o `webserver-sg` as
 **07 – Instância em execução** (`screenshots/07-instance-running.png`)
 ![Instância running](screenshots/07-instance-running.png)
 O `describe-instances` mostra uma instância `running`, tipo `t3.micro`, na `subnet-default-c`.
+
+---
+
 
 **08 – Bucket S3 e ficheiro** (`screenshots/08-s3-bucket-upload.png`)
 ![Bucket S3](screenshots/08-s3-bucket-upload.png)
