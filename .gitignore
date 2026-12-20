@@ -1,0 +1,13 @@
+# Chaves e credenciais (nunca publicar)
+*.pem
+*.key
+.env
+.aws/
+credentials
+
+# Ficheiro de teste local
+cloud.txt
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
