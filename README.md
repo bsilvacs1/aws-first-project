@@ -187,7 +187,9 @@ Criação do `webserver-sg` na `vpc-default`. A consulta mostra o grupo ainda se
 
 
 **05 – Regra da porta 80** (`screenshots/05-port-80-rule.png`)
+
 ![Porta 80](screenshots/05-port-80-rule.png)
+
 A regra TCP 80 aberta a `0.0.0.0/0`. Este foi o primeiro Security Group, que depois foi recriado (ver "Problemas encontrados").
 
 
