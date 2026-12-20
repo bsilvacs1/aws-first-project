@@ -190,7 +190,8 @@ Criação do `webserver-sg` na `vpc-default`. A consulta mostra o grupo ainda se
 ![Porta 80](screenshots/05-port-80-rule.png)
 A regra TCP 80 aberta a `0.0.0.0/0`. Este foi o primeiro Security Group, que depois foi recriado (ver "Problemas encontrados").
 
---
+
+---
 
 
 **06 – Lançamento da instância** (`screenshots/06-run-instances.png`)
@@ -210,6 +211,8 @@ O `describe-instances` mostra uma instância `running`, tipo `t3.micro`, na `sub
 **08 – Bucket S3 e ficheiro** (`screenshots/08-s3-bucket-upload.png`)
 ![Bucket S3](screenshots/08-s3-bucket-upload.png)
 Criação do bucket, o erro do `echo` sem espaço e a listagem com o `cloud.txt` (39 bytes).
+
+---
 
 ## Testes e validação
 
