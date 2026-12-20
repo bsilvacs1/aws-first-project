@@ -159,28 +159,36 @@ aws s3 ls s3://$BUCKET/
 ## Screenshots
 
 **01 – Identidade no laboratório** (`screenshots/01-identity.png`)
+
 ![Identidade](screenshots/01-identity.png)
+
 O `get-caller-identity` mostra a conta `000000000000` e o `root`, que confirmam ser um laboratório. Em cima vê-se também um erro meu (`config.sh: command not found`).
 
 ---
 
 
 **02 – Subnets disponíveis** (`screenshots/02-subnets.png`)
+
 ![Subnets](screenshots/02-subnets.png)
+
 Três subnets na `vpc-default`, uma por zona, todas com IP público.
 
 ---
 
 
 **03 – AMIs disponíveis** (`screenshots/03-ami-list.png`)
+
 ![AMIs](screenshots/03-ami-list.png)
+
 Quatro imagens oficiais da Amazon. Escolhi o Amazon Linux 2023.
 
 ---
 
 
 **04 – Security Group criado** (`screenshots/04-security-group-created.png`)
+
 ![Security Group criado](screenshots/04-security-group-created.png)
+
 Criação do `webserver-sg` na `vpc-default`. A consulta mostra o grupo ainda sem regras de entrada.
 
 ---
@@ -197,21 +205,27 @@ A regra TCP 80 aberta a `0.0.0.0/0`. Este foi o primeiro Security Group, que dep
 
 
 **06 – Lançamento da instância** (`screenshots/06-run-instances.png`)
+
 ![run-instances](screenshots/06-run-instances.png)
+
 O comando `run-instances` com as variáveis. A saída mostra o `webserver-sg` associado.
 
 ---
 
 
 **07 – Instância em execução** (`screenshots/07-instance-running.png`)
+
 ![Instância running](screenshots/07-instance-running.png)
+
 O `describe-instances` mostra uma instância `running`, tipo `t3.micro`, na `subnet-default-c`.
 
 ---
 
 
 **08 – Bucket S3 e ficheiro** (`screenshots/08-s3-bucket-upload.png`)
+
 ![Bucket S3](screenshots/08-s3-bucket-upload.png)
+
 Criação do bucket, o erro do `echo` sem espaço e a listagem com o `cloud.txt` (39 bytes).
 
 ---
