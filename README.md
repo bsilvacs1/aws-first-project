@@ -5,9 +5,9 @@
 Este é o meu primeiro projeto prático na AWS. Fiz tudo pelo **AWS CLI** (terminal), sem usar a consola gráfica, num **laboratório da LINUXtips**. O laboratório é um ambiente emulado e não uma conta AWS real.
 
 Criei:
-- uma instância EC2 `t3.micro` com Amazon Linux 2023;
-- um Security Group com a porta 80 aberta;
-- um bucket S3 com um ficheiro de teste.
+- Uma instância EC2 `t3.micro` com Amazon Linux 2023;
+- Um Security Group com a porta 80 aberta;
+- Um bucket S3 com um ficheiro de teste.
 
 > **Importante:** não instalei servidor web, por isso a instância **não responde a pedidos HTTP**. A EC2 e o S3 também **não estão ligados entre si**. É um projeto de aprendizagem.
 
