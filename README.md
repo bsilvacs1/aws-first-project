@@ -273,4 +273,4 @@ Nada disto foi implementado. São ideias para o futuro:
 - Escolher a AMI mais recente por filtro, em vez de copiar o ID de uma lista.
 
 ---
-*Ambiente: laboratório controlado da LINUXtips (emulado).*
+*Projeto feito por Bruno Silva, dentro de ambiente controlado e emulado*
